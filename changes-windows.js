@@ -2,8 +2,15 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.windowsChanges = [
   {
-    "version": "0.1.20",
+    "version": "0.1.21",
     "date": "2026-12-07",
+    "notes": [
+      "Small fixes"
+    ]
+  },
+  {
+    "version": "0.1.20 0.1.18",
+    "date": "2026-12-07 2026-11-29",
     "notes": [
       "Optional clean-up: a language model can tidy punctuation, capitals and paragraphs and remove filler words after each dictation, without changing your words",
       "A welcome guide on the first run: the microphone, your key, the dictation key and a first try",
@@ -15,13 +22,7 @@ window.WISPY.windowsChanges = [
       "If Wispy crashes it starts again by itself and says what went wrong",
       "Text is no longer pasted into an open menu",
       "A file is always compressed before it is sent, and long recordings are given longer to come back",
-      "The version number is shown in Settings › General"
-    ]
-  },
-  {
-    "version": "0.1.18",
-    "date": "2026-11-29",
-    "notes": [
+      "The version number is shown in Settings › General",
       "Transcribe audio and video files",
       "Check every saved key when Settings opens",
       "Show the selected provider's balance in the tray menu",
