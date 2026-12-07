@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wispy: what's new</title>
+<meta name="description" content="The changes in each version of Wispy for Mac and for Windows.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="">Wispy</a>
+    <nav><a href="./#features">Features</a><a href="./#install">Install</a><a href="changes.html">What's new</a><a href="./#download">Download</a></nav>
+  </header>
+
+  <section>
+    <h2>What's new</h2>
+    <p class="sub">The changes in each version of Wispy.</p>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="mac" aria-selected="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> Mac</button>
+      <button role="tab" data-tab="windows" aria-selected="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 1h10.5v10.5H1zM12.5 1H23v10.5H12.5zM1 12.5h10.5V23H1zM12.5 12.5H23V23H12.5z"/></svg> Windows</button>
+    </div>
+    <div class="log" data-changes></div>
+  </section>
+</div>
+<footer><div class="wrap">Wispy · a dictation app for Mac and Windows</div></footer>
+<script src="changes-mac.js"></script>
+<script src="changes-windows.js"></script>
+<script>
+  // changes-mac.js and changes-windows.js are rewritten at every release.
+  function longDate(date) {
+    return new Date(date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+  }
+  function entry(change) {
+    var box = document.createElement("div");
+    box.className = "entry";
+    var when = document.createElement("div");
+    when.className = "when";
+    when.textContent = "V " + change.version;
+    var day = document.createElement("span");
+    day.textContent = longDate(change.date);
+    when.append(day);
+    var list = document.createElement("ul");
+    (change.notes || []).forEach(function (note) {
+      var item = document.createElement("li");
+      item.textContent = note;
+      list.append(item);
+    });
+    box.append(when, list);
+    return box;
+  }
+  function show(os) {
+    var changes = (window.WISPY || {})[os + "Changes"] || [];
+    var target = document.querySelector("[data-changes]");
+    target.textContent = changes.length ? "" : "No versions listed yet.";
+    changes.forEach(function (change) { target.append(entry(change)); });
+    document.querySelectorAll("[data-tab]").forEach(function (tab) {
+      tab.setAttribute("aria-selected", tab.dataset.tab === os ? "true" : "false");
+    });
+  }
+  document.querySelectorAll("[data-tab]").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      history.replaceState(null, "", "#" + tab.dataset.tab);
+      show(tab.dataset.tab);
+    });
+  });
+  // changes.html#windows opens on Windows; otherwise the visitor's own system.
+  var asked = location.hash.replace("#", "");
+  show(asked === "mac" || asked === "windows" ? asked : /Win/i.test(navigator.userAgent) ? "windows" : "mac");
+</script>
+</body>
+</html>
