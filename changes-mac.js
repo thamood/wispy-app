@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.8.0",
+    "date": "2026-12-07",
+    "notes": [
+      "A dictation is no longer lost if Wispy crashes: the recording is kept, and the next start offers to transcribe it and show the text"
+    ]
+  },
+  {
     "version": "0.7.1",
     "date": "2026-12-07",
     "notes": [
