@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.7.0",
+    "date": "2026-12-07",
+    "notes": [
+      "A welcome guide on the first run: permissions, your key, the dictation key and a first try, with a button in Settings › General to show it again"
+    ]
+  },
+  {
     "version": "0.6.2",
     "date": "2026-12-07",
     "notes": [
