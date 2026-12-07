@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.7.1",
+    "date": "2026-12-07",
+    "notes": [
+      "Welcome guide: the try-it step shows what to press in large type inside a frame"
+    ]
+  },
+  {
     "version": "0.7.0",
     "date": "2026-12-07",
     "notes": [
