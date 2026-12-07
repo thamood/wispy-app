@@ -26,8 +26,13 @@
   </section>
 </div>
 <footer><div class="wrap">Wispy · a dictation app for Mac and Windows</div></footer>
-<script src="changes-mac.js"></script>
-<script src="changes-windows.js"></script>
+<script>
+  // Fetched afresh on every visit (the time in the address defeats the
+  // browser's and GitHub's ten-minute cache), so a new release shows at once.
+  ["changes-mac.js", "changes-windows.js"].forEach(function (file) {
+    document.write('<script src="' + file + '?t=' + Date.now() + '"><\/script>');
+  });
+</script>
 <script>
   // changes-mac.js and changes-windows.js are rewritten at every release.
   function longDate(date) {

@@ -129,8 +129,13 @@
   </section>
 </div>
 <footer><div class="wrap">Wispy · a dictation app for Mac and Windows</div></footer>
-<script src="version-mac.js"></script>
-<script src="version-windows.js"></script>
+<script>
+  // Fetched afresh on every visit (the time in the address defeats the
+  // browser's and GitHub's ten-minute cache), so a new release shows at once.
+  ["version-mac.js", "version-windows.js"].forEach(function (file) {
+    document.write('<script src="' + file + '?t=' + Date.now() + '"><\/script>');
+  });
+</script>
 <script>
   // The visitor's own system gets the main button; the other one is quieter.
   var windows = /Win/i.test(navigator.userAgent);
