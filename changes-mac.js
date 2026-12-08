@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.12.0",
+    "date": "2026-12-08",
+    "notes": [
+      "A glow around the indicator in its own colour, with a slider for its strength"
+    ]
+  },
+  {
     "version": "0.11.0",
     "date": "2026-12-08",
     "notes": [
