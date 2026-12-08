@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.11.0",
+    "date": "2026-12-08",
+    "notes": [
+      "Choose the indicator's size: Small, Medium, Large or Extra Large, with the text and icon growing with it"
+    ]
+  },
+  {
     "version": "0.10.1",
     "date": "2026-12-08",
     "notes": [
