@@ -2,6 +2,14 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.9.0",
+    "date": "2026-12-08",
+    "notes": [
+      "Cohere added as a provider, with its Transcribe 2 models",
+      "Dictate with a model on your own Mac: download Transcribe 2 or its smaller Nano, choose the folder they live in, no key and nothing uploaded"
+    ]
+  },
+  {
     "version": "0.8.0",
     "date": "2026-12-07",
     "notes": [

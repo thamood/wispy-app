@@ -1,3 +1,3 @@
 // Written by scripts/release.sh in the Mac repo at every release.
 window.WISPY = window.WISPY || {};
-window.WISPY.mac = { version: "0.8.0", date: "2026-12-07", size: 2287358 };
+window.WISPY.mac = { version: "0.9.0", date: "2026-12-08", size: 5502900 };
