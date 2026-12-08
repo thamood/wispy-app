@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.10.1",
+    "date": "2026-12-08",
+    "notes": [
+      "Cohere's API is no longer a provider; Cohere's models still run on your Mac"
+    ]
+  },
+  {
     "version": "0.10.0",
     "date": "2026-12-08",
     "notes": [
