@@ -15,7 +15,7 @@
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#"><img src="icon.png" alt="">Wispy</a>
-    <nav><a href="#features">Features</a><a href="#install">Install</a><a href="changes.html">What's new</a><a href="#download">Download</a></nav>
+    <nav><a href="#features">Features</a><a href="#models">Models</a><a href="#install">Install</a><a href="changes.html">What's new</a><a href="#download">Download</a></nav>
   </header>
 
   <div class="hero">
@@ -56,14 +56,29 @@
     <div class="grid">
       <div class="card"><h3>Types where you type</h3><p>The transcript is pasted into the app you are using, and your clipboard is put back as it was.</p></div>
       <div class="card"><h3>Hands-free mode</h3><p>Double-tap the key to keep recording without holding it. Press Enter, or the key again, to finish.</p></div>
-      <div class="card"><h3>Your choice of model</h3><p>Use speech-to-text models from OpenRouter, fal.ai or HUMAIN Voice (on Mac also Cohere), and switch between them whenever you like.</p></div>
+      <div class="card"><h3>Your choice of model</h3><p>Use speech-to-text models from OpenRouter, fal.ai or HUMAIN Voice, and on Mac also Cohere, and switch between them whenever you like. <a href="#models">See the models</a>.</p></div>
       <div class="card"><h3>Models on your own Mac <span class="tag">Mac</span></h3><p>Download a model and dictate with no key, no cost and no internet. Your audio never leaves the Mac. Needs Apple silicon.</p></div>
+      <div class="card"><h3>As spoken, or clean <span class="tag">Mac</span></h3><p>With Cohere's Transcribe 2 models, choose whether the text keeps every word or leaves out the ums, repeated words and false starts.</p></div>
       <div class="card"><h3>Optional clean-up</h3><p>A language model can tidy punctuation and formatting after transcription, without changing your words.</p></div>
       <div class="card"><h3>Audio and video files</h3><p>Choose a recording from the menu and get its transcript in a window.</p></div>
       <div class="card"><h3>History and spending</h3><p>Every dictation is kept on your computer, with what it cost, so you can find it again and see what you spend.</p></div>
       <div class="card"><h3>Smaller uploads</h3><p>Silence is trimmed and the audio compressed before it is sent, so each dictation is faster and cheaper.</p></div>
       <div class="card"><h3>An indicator that suits you</h3><p>Choose its colour and a dark or light background, and where it sits: above the Dock or taskbar, mid-screen or next to your text cursor.</p></div>
+      <div class="card"><h3>Nothing lost in a crash</h3><p>The recording is kept on your computer while you speak. If Wispy stops before the text arrives, it starts again and offers to transcribe what you said.</p></div>
+      <div class="card"><h3>A welcome guide</h3><p>The first time it runs, Wispy walks you through the permissions, your key and the dictation key, with a box to try it in.</p></div>
       <div class="card"><h3>No account with us</h3><p>There is no sign-up and no Wispy server. Your key stays in your computer's own secure store, and your audio goes only to the provider you chose.</p></div>
+    </div>
+  </section>
+
+  <section id="models">
+    <h2>Models it works with</h2>
+    <p class="sub">Choose a provider in Settings, then any of its models. OpenRouter's and fal.ai's lists are read live, so new models appear by themselves.</p>
+    <div class="grid">
+      <div class="card"><h3>OpenRouter</h3><p>More than 30 models, among them OpenAI Whisper and GPT-4o Transcribe, ElevenLabs Scribe v2, Google Chirp 3 and Gemini Transcribe, Deepgram Nova-3, AssemblyAI Universal, Mistral Voxtral, Microsoft MAI-Transcribe, NVIDIA Parakeet and Cohere Transcribe 2.</p></div>
+      <div class="card"><h3>fal.ai</h3><p>Wizper (Whisper v3), ElevenLabs Scribe v2, Cohere Transcribe, NVIDIA's Speech-to-Text and its Turbo version, and Kotoba.</p></div>
+      <div class="card"><h3>HUMAIN Voice</h3><p>Bayan Arabic + English, for Arabic, English and both mixed in one sentence, Bayan Arabic, Bayan Auto, Nida Arabic and Fast English.</p></div>
+      <div class="card"><h3>Cohere <span class="tag">Mac</span></h3><p>Transcribe 2 and Transcribe 2 Nano, in 14 languages including Arabic and English with the language detected for you, Transcribe Arabic, and the first Transcribe.</p></div>
+      <div class="card"><h3>On your own Mac <span class="tag">Mac</span></h3><p>Cohere's Transcribe 2 Nano (a 528 MB download) and Transcribe 2 (1.4 GB), run on the Mac itself with no key. Keep them in any folder, an external drive included.</p></div>
     </div>
   </section>
 
@@ -72,7 +87,7 @@
     <p class="sub">Wispy is free. Transcription is done by a provider you pay directly, usually a fraction of a cent per dictation.</p>
     <div class="grid">
       <div class="card"><h3>A Mac or a PC</h3><p>macOS 14 or later, on Apple silicon or Intel. Or Windows 10 or 11, 64-bit.</p></div>
-      <div class="card"><h3>An API key</h3><p>From <a href="https://openrouter.ai">OpenRouter</a>, <a href="https://fal.ai">fal.ai</a> or <a href="https://voice.humain.com">HUMAIN Voice</a>, with some credit on the account. Wispy tells you whether the key works. On a Mac with Apple silicon you can skip the key and use a model on the Mac itself.</p></div>
+      <div class="card"><h3>An API key</h3><p>From <a href="https://openrouter.ai">OpenRouter</a>, <a href="https://fal.ai">fal.ai</a> or <a href="https://voice.humain.com">HUMAIN Voice</a>, with some credit on the account, or on Mac from <a href="https://cohere.com">Cohere</a>. Wispy tells you whether the key works. On a Mac with Apple silicon you can skip the key and use a model on the Mac itself.</p></div>
       <div class="card"><h3>A microphone</h3><p>On Mac, Wispy asks for two permissions when it first starts: Microphone, and Accessibility to notice the key and type the text. Windows asks for none.</p></div>
     </div>
   </section>
@@ -87,9 +102,9 @@
           <li><strong>Download Wispy</strong> and open the disk image. Drag Wispy onto the Applications folder next to it.</li>
           <li><strong>Open Wispy from Applications.</strong> macOS says it cannot verify the app. Click Done.</li>
           <li><strong>Allow it once.</strong> Open System Settings › Privacy &amp; Security, scroll down to "Wispy was blocked" and click Open Anyway.</li>
-          <li><strong>Grant the two permissions.</strong> Wispy opens its settings and shows a button for Accessibility and for Microphone.</li>
-          <li><strong>Add your key.</strong> Click the Wispy icon in the menu bar › Settings, choose your provider, paste the key and click Save keys. The box turns green when the key works.</li>
-          <li><strong>Hold <kbd>Fn</kbd> and speak.</strong> If macOS reacts to the Fn key itself, set System Settings › Keyboard › "Press 🌐 key to" to Do Nothing.</li>
+          <li><strong>Follow the welcome guide.</strong> It opens by itself the first time, with an Allow button for Accessibility and for Microphone.</li>
+          <li><strong>Add your key.</strong> In the guide, choose your provider, paste the key and click Save and Check. The box turns green when the key works.</li>
+          <li><strong>Hold <kbd>Fn</kbd> and speak.</strong> The guide has a box to try it in. If macOS reacts to the Fn key itself, set System Settings › Keyboard › "Press 🌐 key to" to Do Nothing.</li>
         </ol>
       </div>
       <div>
