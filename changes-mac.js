@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.9.1",
+    "date": "2026-12-08",
+    "notes": [
+      "Transcript style for Cohere's Transcribe 2 models: as spoken, or clean without ums, repeated words and false starts"
+    ]
+  },
+  {
     "version": "0.9.0",
     "date": "2026-12-08",
     "notes": [
