@@ -2,6 +2,13 @@
 window.WISPY = window.WISPY || {};
 window.WISPY.macChanges = [
   {
+    "version": "0.10.0",
+    "date": "2026-12-08",
+    "notes": [
+      "Two more models to run on your Mac, Whisper Large v3 and Qwen3 ASR 1.7B; download from a list and delete several at once"
+    ]
+  },
+  {
     "version": "0.9.1",
     "date": "2026-12-08",
     "notes": [
